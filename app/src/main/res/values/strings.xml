@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Contatos</string>
+    <string name="meus_contatos">Meus Contatos</string>
+    <string name="novo_contato">Novo Contato</string>
+    <string name="contato_inserido_com_sucesso">Contato inserido com sucesso!</string>
+</resources>
